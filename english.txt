@@ -1,0 +1,15 @@
+Python is a popular, high-level programming language known for its simple, English-like syntax that is easy to read and write. Created by Guido van Rossum in 1991, it is used worldwide to build websites, automate tasks, and power artificial intelligence.
+
+Key Features
+
+• Easy to read. Python uses plain words and clean indentation instead of complex brackets or semicolons, requiring fewer lines of code than languages like C or Java.
+• Interpreted and fast to test. You can run your code immediately line by line without waiting for a separate compiling step.
+• Multi-purpose. It supports different coding styles, including object-oriented, procedural, and functional programming.
+• Free and cross-platform. You can download it for free from the official Python website and run the same code on Windows, Mac, and Linux.
+• Rich library ecosystem. Python comes with a large built-in standard library and thousands of free add-on packages for specialized tasks.
+
+Common Uses
+
+• Artificial Intelligence & Data Science. Developers rely on libraries like NumPy, Pandas, and TensorFlow to analyze data and train machine learning models.
+• Web Development. Frameworks like Django and Flask make it quick to build secure back-end websites and apps.
+• Task Automation. People write short Python scripts to automatically organize files, scrape websites, or update spreadsheets.
